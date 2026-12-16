@@ -1,0 +1,16 @@
+/.original/
+/model/
+/data/HAM10000_metadata.csv
+/data/samples/
+/data/all_images/
+/runs/
+*.mlpackage/
+*.mlmodel
+*.h5
+*.keras
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.env*

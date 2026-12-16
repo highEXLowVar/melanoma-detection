@@ -1,0 +1,86 @@
+{
+  "images": 28,
+  "correct_type": 14,
+  "correct_group": 18,
+  "melanomas": 8,
+  "called_mel": 1,
+  "mel_flagged": 2,
+  "missed_but_flagged": 1,
+  "group_positives": 16,
+  "true_positives": 6,
+  "false_positives": 0,
+  "classes": [
+    "NV",
+    "MEL",
+    "BKL",
+    "BCC",
+    "AK",
+    "VASC",
+    "DF"
+  ],
+  "confusion": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}
